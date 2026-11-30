@@ -69,7 +69,12 @@ class _LoginPageState extends State<LoginPage> {
     final t = Theme.of(context).textTheme;
     return Scaffold(
       body: Stack(children: [
-        Container(height: 300, decoration: const BoxDecoration(gradient: AppColors.heroGradient)),
+        // The dark header is at least half the screen, so the white title above the form always sits on
+        // it. A fixed 300 left the title on the white background on tall phones.
+        Container(
+          height: (MediaQuery.sizeOf(context).height * 0.5).clamp(300.0, double.infinity).toDouble(),
+          decoration: const BoxDecoration(gradient: AppColors.heroGradient),
+        ),
         SafeArea(
           child: Center(
             child: SingleChildScrollView(

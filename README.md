@@ -6,6 +6,23 @@ your doctor, and check drug interactions.
 
 Graduation project (2024), rebuilt in 2026 by Mahmoud Yosri.
 
+**Website:** [mahmoudyosrimahmoud13.github.io/Medical_integration_system](https://mahmoudyosrimahmoud13.github.io/Medical_integration_system/)
+
+**Android app:** [Releases page](https://github.com/mahmoudyosrimahmoud13/Medical_integration_system/releases/latest)
+
+<p>
+  <img src="docs/img/web-patient-home.webp" width="66%" alt="Patient home on the website">
+  <img src="docs/img/app-home.webp" width="22%" alt="Patient home in the Android app">
+</p>
+
+| Doctor adds a drug, the safety check warns | Arabic, right to left | Dark mode |
+|---|---|---|
+| ![Interaction check](docs/img/web-interaction-check.webp) | ![Arabic](docs/img/web-patient-home-ar.webp) | ![Dark](docs/img/web-patient-home-dark.webp) |
+
+| Book | Record | Pharmacy chat | Doctor workspace |
+|---|---|---|---|
+| ![Booking](docs/img/app-booking.webp) | ![Record](docs/img/app-record.webp) | ![Chat](docs/img/app-chat.webp) | ![Doctor](docs/img/app-doctor-today.webp) |
+
 | Folder        | What it is                                                     |
 |---------------|----------------------------------------------------------------|
 | `Backend/`    | FastAPI API (Python). Also keeps the old 2024 API paths working |

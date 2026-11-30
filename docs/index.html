@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HealthHub | Your doctor, your pharmacy and your record in one place</title>
+<meta name="description" content="HealthHub connects patients, doctors, hospitals and pharmacies in Egypt around one medical record. Book a visit, get the prescription on your phone, fill it with a code, and catch drug interactions before they happen.">
+<meta property="og:title" content="HealthHub">
+<meta property="og:description" content="Patients, doctors, hospitals and pharmacies around one medical record. Website and Android app, in English and Arabic.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mahmoudyosrimahmoud13.github.io/Medical_integration_system/">
+<meta property="og:image" content="https://mahmoudyosrimahmoud13.github.io/Medical_integration_system/img/web-landing.webp">
+<meta name="theme-color" content="#1b1f3b">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/instrument-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.svg" alt="" width="34" height="34">HealthHub</a>
+    <nav aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#roles">For everyone</a>
+      <a href="#app">Android app</a>
+      <a href="#run">Run it</a>
+      <a class="gh" href="https://github.com/mahmoudyosrimahmoud13/Medical_integration_system">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Your doctor, your pharmacy and your record, <em>finally talking to each other.</em></h1>
+        <p class="lede">HealthHub connects patients, doctors, hospitals and pharmacies in Egypt around one medical record. Book a visit, get the prescription on your phone, fill it anywhere with a code, and catch dangerous drug combinations before they happen.</p>
+        <div class="actions">
+          <a class="btn amber" href="https://github.com/mahmoudyosrimahmoud13/Medical_integration_system/releases/latest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg>Get the Android app</a>
+          <a class="btn ghost" href="#run">Run it on your computer</a>
+          <a class="btn ghost" href="https://github.com/mahmoudyosrimahmoud13/Medical_integration_system">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>Source code</a>
+        </div>
+        <p class="note">A website for every role and an Android app, in English and Arabic, light and dark.</p>
+      </div>
+      <div class="stage">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><span>healthhub / home</span></div>
+          <img src="img/web-patient-home.webp" width="1280" height="800" alt="The patient home page on the HealthHub website: next visit, quick actions and specialties"></div>
+        <div class="phone"><img src="img/app-home.webp" width="600" height="1298" alt="The patient home screen in the HealthHub Android app"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="relay" id="how">
+    <div class="wrap">
+      <div class="head">
+        <h2>One prescription, start to finish</h2>
+        <p class="lede">Follow Sara, who takes warfarin for her heart, through one ordinary visit. Every picture below is a real screen from the app or the website.</p>
+      </div>
+      <ol class="steps" style="list-style:none;margin:0;padding:0">
+        <li class="step">
+          <span class="num">1</span>
+          <div><span class="who">Patient, on the phone</span><h3>Sara books a visit</h3></div>
+          <p>She picks Dr. Ahmed Hassan, a cardiologist in Maadi, and a free hour. Hours other patients took are crossed out.</p>
+          <figure><div class="shot app"><img src="img/app-booking.webp" width="600" height="1298" loading="lazy" alt="Booking sheet with days and free hours, one hour crossed out"></div></figure>
+        </li>
+        <li class="step">
+          <span class="num">2</span>
+          <div><span class="who">Doctor, on the website</span><h3>The doctor adds a drug, HealthHub checks it</h3></div>
+          <p>When Dr. Ahmed adds aspirin, the check warns that it adds to warfarin's blood-thinning effect, before the visit is saved.</p>
+          <figure><div class="shot web"><img src="img/web-interaction-check.webp" width="1280" height="860" loading="lazy" alt="New visit form with a red warning: aspirin may increase the anticoagulant effect of warfarin"></div></figure>
+        </li>
+        <li class="step">
+          <span class="num">3</span>
+          <div><span class="who">Patient, on the phone</span><h3>It lands in her record</h3></div>
+          <p>Every medicine, how often and until when, next to her conditions and past visits.</p>
+          <figure><div class="shot app"><img src="img/app-record.webp" width="600" height="1298" loading="lazy" alt="Medical record with active drugs, visits and chronic conditions"></div></figure>
+        </li>
+        <li class="step">
+          <span class="num">4</span>
+          <div><span class="who">Pharmacy, at the counter</span><h3>A code instead of a paper slip</h3></div>
+          <p>Sara shares a 6-character code that works for 30 minutes. The pharmacy types it and sees exactly what to give.</p>
+          <figure><div class="shot app"><img src="img/app-pharmacy-counter.webp" width="600" height="1298" loading="lazy" alt="Pharmacy counter screen asking for the patient's code"></div></figure>
+        </li>
+        <li class="step">
+          <span class="num">5</span>
+          <div><span class="who">Messages</span><h3>And they keep talking</h3></div>
+          <p>Sara asks the pharmacy to keep her warfarin refill. Chats open only after a real booking or with a pharmacy, so nobody gets cold messages.</p>
+          <figure><div class="shot app"><img src="img/app-chat.webp" width="600" height="1298" loading="lazy" alt="Chat between Sara and El Nour Pharmacy about a warfarin refill"></div></figure>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="roles">
+    <div class="wrap">
+      <div class="head">
+        <h2>Five ways in, one record</h2>
+        <p class="lede">Each person gets their own workspace. Someone who is both a doctor and a patient switches with one click.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Roles">
+        <button role="tab" id="t-patient" aria-controls="p-patient" aria-selected="true">Patient</button>
+        <button role="tab" id="t-doctor" aria-controls="p-doctor" aria-selected="false" tabindex="-1">Doctor</button>
+        <button role="tab" id="t-pharmacy" aria-controls="p-pharmacy" aria-selected="false" tabindex="-1">Pharmacy</button>
+        <button role="tab" id="t-hospital" aria-controls="p-hospital" aria-selected="false" tabindex="-1">Hospital</button>
+        <button role="tab" id="t-admin" aria-controls="p-admin" aria-selected="false" tabindex="-1">Admin</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-patient" aria-labelledby="t-patient">
+        <div>
+          <h3>Care that follows you</h3>
+          <ul>
+            <li><b>Find a doctor</b> by specialty, governorate and area, with prices, ratings and working hours.</li>
+            <li><b>Book, move or cancel</b> a visit in a few taps.</li>
+            <li><b>One medical record:</b> medicines, conditions, visits and scans.</li>
+            <li><b>Find a medicine</b> by the name on the box, like Panadol or Concor, and see which pharmacies have it.</li>
+            <li>Rate your doctor and message the people who treat you.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span>healthhub / doctors</span></div><img src="img/web-doctors.webp" width="1280" height="800" loading="lazy" alt="Doctor search with filters for specialty, governorate and area"></div>
+          <div class="pair" style="margin-top:14px">
+            <div class="browser"><img src="img/web-find-medicine.webp" width="1280" height="800" loading="lazy" alt="Pharmacies that stock a medicine"></div>
+            <div class="browser"><img src="img/web-record.webp" width="1280" height="800" loading="lazy" alt="Medical record on the website"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-doctor" aria-labelledby="t-doctor" hidden>
+        <div>
+          <h3>A clinic in a browser tab</h3>
+          <ul>
+            <li><b>Today:</b> who booked, their age and phone, with one click to cancel.</li>
+            <li><b>Working hours and price</b> for each day of the week.</li>
+            <li><b>Open a patient's record</b> and write the visit, the condition and the prescription.</li>
+            <li>The <b>safety check</b> runs on every new drug.</li>
+            <li>New doctors apply with their certificates and wait for review.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span>healthhub / doctor</span></div><img src="img/web-doctor-today.webp" width="1280" height="800" loading="lazy" alt="Doctor workspace with today's booked patients"></div>
+          <div class="pair" style="margin-top:14px">
+            <div class="browser"><img src="img/web-doctor-schedule.webp" width="1280" height="800" loading="lazy" alt="Weekly working hours"></div>
+            <div class="browser"><img src="img/web-doctor-patient-record.webp" width="1280" height="860" loading="lazy" alt="A patient's record opened by the doctor"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-pharmacy" aria-labelledby="t-pharmacy" hidden>
+        <div>
+          <h3>Stock people can find</h3>
+          <ul>
+            <li><b>Counter:</b> type the patient's code and see their current prescription.</li>
+            <li><b>Stock</b> with quantities and prices, so patients searching nearby find you.</li>
+            <li><b>165 real products</b> from the Egyptian market, linked to their active ingredients.</li>
+            <li>Answer patients' questions about stock and delivery.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span>healthhub / pharmacy</span></div><img src="img/web-pharmacy-stock.webp" width="1280" height="800" loading="lazy" alt="Pharmacy stock list with quantities and prices"></div>
+          <div class="pair" style="margin-top:14px">
+            <div class="browser"><img src="img/web-pharmacy-counter.webp" width="1280" height="800" loading="lazy" alt="Pharmacy counter waiting for a patient code"></div>
+            <div class="browser"><img src="img/web-messages.webp" width="1280" height="800" loading="lazy" alt="Message inbox"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-hospital" aria-labelledby="t-hospital" hidden>
+        <div>
+          <h3>Departments and their doctors</h3>
+          <ul>
+            <li>Group doctors into <b>departments</b> and add them by their HealthHub email.</li>
+            <li>See the <b>appointments</b> booked with your doctors.</li>
+            <li>Coordinate with your team by message.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span>healthhub / hospital</span></div><img src="img/web-hospital.webp" width="1280" height="800" loading="lazy" alt="Hospital workspace with departments and doctors"></div>
+          <div class="pair" style="margin-top:14px">
+            <div class="browser"><img src="img/web-hospitals.webp" width="1280" height="800" loading="lazy" alt="Hospitals list for patients"></div>
+            <div class="browser"><img src="img/web-doctor-profile.webp" width="1280" height="800" loading="lazy" alt="A doctor's public profile"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-admin" aria-labelledby="t-admin" hidden>
+        <div>
+          <h3>Nobody joins without a review</h3>
+          <ul>
+            <li>Doctors, pharmacies and hospitals <b>apply</b>. The admin reads their details and certificates.</li>
+            <li><b>Accept or reject</b> with one click. The applicant gets a notification.</li>
+            <li>A support account can help any user by message.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span>healthhub / admin</span></div><img src="img/web-admin-requests.webp" width="1280" height="800" loading="lazy" alt="Admin requests to review, with accept and reject buttons"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="safety" id="safety">
+    <div class="wrap">
+      <div>
+        <h2>A safety check before every prescription</h2>
+        <p class="lede" style="margin-top:18px">When a doctor adds a drug, HealthHub checks it against everything the patient already takes. The warning shows up while the visit is being written, not after.</p>
+        <div class="facts">
+          <div><b>191,511</b><span>known drug pairs that interact, from DrugBank</span></div>
+          <div><b>86</b><span>kinds of interaction, each explained in a plain sentence</span></div>
+          <div><b>95%</b><span>the confidence the optional AI model needs before it answers for a pair the list doesn't cover</span></div>
+        </div>
+      </div>
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>new visit: Sara</span></div><img src="img/web-interaction-check.webp" width="1280" height="860" loading="lazy" alt="Interaction warning for aspirin with bisoprolol, metformin and warfarin"></div>
+    </div>
+  </section>
+
+  <section id="app">
+    <div class="wrap">
+      <div class="head">
+        <h2>The Android app</h2>
+        <p class="lede">Built with Flutter, it does what the website does, for patients, doctors and pharmacies. The patient side has a soft <span class="clay">clay</span> look, while medical screens stay flat and clear. GitHub builds the app and publishes it on the Releases page.</p>
+      </div>
+      <div class="strip" tabindex="0" aria-label="Android app screens">
+        <figure><div class="phone"><img src="img/app-connect.webp" width="600" height="1298" loading="lazy" alt="Connect to your server screen"></div><figcaption>First start: paste your server's address</figcaption></figure>
+        <figure><div class="phone"><img src="img/app-home.webp" width="600" height="1298" loading="lazy" alt="Patient home"></div><figcaption>Home</figcaption></figure>
+        <figure><div class="phone"><img src="img/app-doctors.webp" width="600" height="1298" loading="lazy" alt="Find a doctor"></div><figcaption>Find a doctor</figcaption></figure>
+        <figure><div class="phone"><img src="img/app-doctor-profile.webp" width="600" height="1298" loading="lazy" alt="Doctor profile"></div><figcaption>Doctor profile</figcaption></figure>
+        <figure><div class="phone"><img src="img/app-booking.webp" width="600" height="1298" loading="lazy" alt="Booking"></div><figcaption>Book an hour</figcaption></figure>
+        <figure><div class="phone"><img src="img/app-record.webp" width="600" height="1298" loading="lazy" alt="Medical record"></div><figcaption>Medical record</figcaption></figure>
+        <figure><div class="phone"><img src="img/app-find-medicine.webp" width="600" height="1298" loading="lazy" alt="Find a pharmacy"></div><figcaption>Find a medicine</figcaption></figure>
+        <figure><div class="phone"><img src="img/app-chat.webp" width="600" height="1298" loading="lazy" alt="Chat"></div><figcaption>Messages</figcaption></figure>
+        <figure><div class="phone"><img src="img/app-doctor-today.webp" width="600" height="1298" loading="lazy" alt="Doctor workspace"></div><figcaption>Doctor workspace</figcaption></figure>
+        <figure><div class="phone"><img src="img/app-settings.webp" width="600" height="1298" loading="lazy" alt="Theme, language and server settings"></div><figcaption>Theme, language and server</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="both">
+        <div class="ar">
+          <div>
+            <h3 lang="ar" dir="rtl">طبيبك وصيدليتك وملفك الطبي، أخيرًا في مكان واحد.</h3>
+            <p style="margin-top:8px;color:var(--muted)">Full Arabic, right to left, on the website and the app, with every governorate and area in Arabic.</p>
+          </div>
+          <div class="combo">
+            <div class="browser"><img src="img/web-patient-home-ar.webp" width="1280" height="800" loading="lazy" alt="Patient home page in Arabic"></div>
+            <div class="phone"><img src="img/app-home-ar.webp" width="600" height="1298" loading="lazy" alt="App home screen in Arabic"></div>
+          </div>
+        </div>
+        <div class="dk">
+          <div>
+            <h3>Light, dark, or follow the phone</h3>
+            <p style="margin-top:8px">Every screen has a dark version, on both the website and the app.</p>
+          </div>
+          <div class="combo">
+            <div class="browser"><img src="img/web-patient-home-dark.webp" width="1280" height="800" loading="lazy" alt="Patient home page in dark mode"></div>
+            <div class="phone"><img src="img/app-home-dark.webp" width="600" height="1298" loading="lazy" alt="App home screen in dark mode"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="built">
+    <div class="wrap">
+      <div class="head"><h2>How it's built</h2></div>
+      <table class="parts">
+        <thead><tr><th>Part</th><th>What it does</th><th>Built with</th></tr></thead>
+        <tbody>
+          <tr><td>API</td><td>Accounts, bookings, records, pharmacies, hospitals, messages and notifications. Still answers the 2024 app's old paths.</td><td>Python, FastAPI, SQLAlchemy, Alembic, SQLite or PostgreSQL, pytest</td></tr>
+          <tr><td>Website</td><td>Every role, a landing page, English and Arabic, light and dark.</td><td>React, TypeScript, Vite, Tailwind CSS, React Query, Zustand, Vitest</td></tr>
+          <tr><td>Android app</td><td>Patients, doctors and pharmacies on the phone.</td><td>Flutter, BLoC (Cubit), clean architecture, Dio</td></tr>
+          <tr><td>AI service</td><td>The drug interaction check.</td><td>FastAPI, DrugBank interaction list, PyTorch MVN-DDI model (optional)</td></tr>
+          <tr><td>Run and share</td><td>One script that sets everything up, loads demo data, backs up, and opens a public link with no server.</td><td>run.sh and run.bat, Docker Compose, Cloudflare Tunnel</td></tr>
+        </tbody>
+      </table>
+      <p class="ci">GitHub Actions tests every part on each push. A new version builds the Android app and publishes it, with a web build of the app, on the Releases page.</p>
+    </div>
+  </section>
+
+  <section class="run" id="run">
+    <div class="wrap">
+      <div>
+        <div class="head" style="margin-bottom:30px"><h2>Run it yourself</h2><p class="lede">No server needed. Your computer runs everything, and phones on your Wi-Fi can use it too.</p></div>
+        <ol class="how">
+          <li><div><h3>Get the code</h3><pre>git clone https://github.com/mahmoudyosrimahmoud13/Medical_integration_system.git
+cd Medical_integration_system</pre></div></li>
+          <li><div><h3>Start it</h3><p>On Linux or macOS, with Python 3.11+ and Node.js 20+. On Windows, run <code>run.bat</code>.</p><pre>./run.sh</pre><p style="margin-top:10px">It sets up what's missing, offers to load the demo data, and prints the addresses.</p></div></li>
+          <li><div><h3>Open it</h3><p>Go to <code>http://localhost:8080</code> and log in with a demo account.</p></div></li>
+          <li><div><h3>Use the phone app</h3><p>Install the app from the <a href="https://github.com/mahmoudyosrimahmoud13/Medical_integration_system/releases/latest">Releases page</a>. On first start, paste the Wi-Fi address <code>run.sh</code> shows, or start with <code>./run.sh --tunnel</code> for a free link that works anywhere.</p></div></li>
+        </ol>
+      </div>
+      <div>
+        <h3 style="margin-bottom:12px">Demo accounts</h3>
+        <table class="logins">
+          <tr><td>Patient</td><td><code>patient@healthhub.local</code></td><td><code>Patient@12345</code></td></tr>
+          <tr><td>Doctor</td><td><code>doctor@healthhub.local</code></td><td><code>Doctor@12345</code></td></tr>
+          <tr><td>Pharmacy</td><td><code>pharmacy@healthhub.local</code></td><td><code>Pharmacy@12345</code></td></tr>
+          <tr><td>Hospital</td><td><code>hospital@healthhub.local</code></td><td><code>Hospital@12345</code></td></tr>
+          <tr><td>Admin</td><td><code>admin@healthhub.local</code></td><td><code>Admin@12345</code></td></tr>
+        </table>
+        <p class="demo">The demo data is built to feel real: 60 doctors covering all 27 governorates, 14 hospitals, 30 pharmacies stocking real Egyptian medicines, and 150 patients with a year of visits, follow-ups and chats in English and Egyptian Arabic.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>HealthHub started as a 2024 graduation project at Kafrelsheikh University and was rebuilt from the ground up in 2026 by Mahmoud Yosri.</p>
+    <span><a href="https://mahmoudyosrimahmoud13.github.io/healthhub.html">Portfolio</a>, <a href="https://github.com/mahmoudyosrimahmoud13/Medical_integration_system">GitHub</a></span>
+  </div>
+</footer>
+
+<script>
+// Role tabs: click or use the arrow keys.
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function show(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(t); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      var next = tabs[(i + d + tabs.length) % tabs.length];
+      show(next); next.focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>
